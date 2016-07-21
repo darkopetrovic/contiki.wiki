@@ -8,6 +8,12 @@
     git checkout 20120911
     ./install-all
     echo "export PATH=/usr/local/msp430/bin:/usr/local/msp430/lib:/usr/local/msp430/include:$PATH" | sudo tee --append ~/.bashrc
+    cd mspgcc-20120911/msp430-libc-20120716/src
+    sudo make PREFIX=/usr/local/msp430
+    sudo PATH=$PATH make PREFIX=/usr/local/msp430 install
+    
+    
+
 
 ## Java compiler
     sudo apt-get install openjdk-7-jdk
